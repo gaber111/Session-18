@@ -62,13 +62,13 @@ Open `http://localhost:8000/` in a browser. No build step or package installatio
 
 ### Demo links
 
+- GitHub Pages: https://gaber111.github.io/Session-18/
 - Vercel: https://session-18-rosy.vercel.app
 - Netlify manual deploy: https://glistening-gecko-55e59e.netlify.app/
 
 ### Repository and other links
 
 - Repository: https://github.com/gaber111/Session-18
-- GitHub Pages: https://gaber111.github.io/Session-18/ (published, but currently flagged by Google Safe Browsing; do not use this as the demo link)
 - Netlify from GitHub: not connected yet.
 
-Use the Vercel or Netlify link for the demo.
+Note: Google Safe Browsing currently flags the `gaber111.github.io` host, so a browser may show a warning before the Pages demo loads. The Vercel and Netlify links are unaffected.
